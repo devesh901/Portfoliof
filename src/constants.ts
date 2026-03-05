@@ -4,7 +4,7 @@
  */
 
 export const PERSONAL_INFO = {
-  name: "Devesh Awasthi ",
+  name: "Devesh Awasthi",
   shortName: "DA",
   title: "Full-Stack Developer & Computer Science Student",
   email: "i.deveshawasthi@gmail.com",
@@ -75,6 +75,6 @@ export const EDUCATION = [
     degree: "Higher Secondary Education",
     institution: "Shivpuri, Madhya Pradesh",
     period: "2025 - 2026",
-    description: "Completed secondary education with focus on Science and Mathematics as a aluminae in St. Charles School. Built strong fundamentals in analytical thinking and problem solving.",
+    description: "Completed secondary education with focus on Science and Mathematics as an alumnus of St. Charles School. Built strong fundamentals in analytical thinking and problem solving.",
   },
 ];
